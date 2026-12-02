@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f3ea">
+  <meta name="description" content="Browse the coffee, tea, and food menu at R.Side Café in Cabanatuan City.">
+  <title>Menu | R.Side Café</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#menu-all">Skip to the menu</a>
+
+  <header class="masthead shell">
+    <div class="brand-row">
+      <span class="wordmark">R<span>.</span>SIDE CAFÉ</span>
+      <a class="visit-link" href="#visit">Find us</a>
+    </div>
+    <div class="hero">
+      <div>
+        <h1>MENU</h1>
+        <p>Coffee, tea &amp; café bites</p>
+      </div>
+      <div class="hero-details">
+        <span>Cabanatuan City</span>
+        <span>Est. 2026</span>
+      </div>
+    </div>
+  </header>
+
+  <nav class="category-nav" aria-label="Menu categories">
+    <div class="shell category-bar">
+      <div class="category-links">
+        <a href="#menu-all" aria-current="true">All items</a>
+        <a href="#coffee">Coffee</a>
+        <a href="#non-coffee">Non-coffee</a>
+        <a href="#appetizers">Appetizers</a>
+        <a href="#sandwiches">Sandwiches</a>
+        <a href="#pasta">Pasta</a>
+        <a href="#rice-meals">Rice meals</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="shell menu" id="menu-all" aria-label="Menu">
+    <p class="menu-note"><span>Prices in Philippine pesos</span><span>TBA means to be announced</span></p>
+    <p class="visually-hidden" role="status" id="category-status"></p>
+
+    <div class="menu-grid">
+      <section id="coffee" aria-labelledby="coffee-title">
+        <table class="menu-table" aria-labelledby="coffee-title">
+          <thead>
+            <tr><td><h2 id="coffee-title">Coffee</h2></td><th scope="col">Hot</th><th scope="col">Cold</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Wake Up Call <span class="item-detail">Americano</span></th><td>₱120</td><td>₱130</td></tr>
+            <tr><th scope="row">Milky Way <span class="item-detail">Cafe Latte</span></th><td>₱140</td><td>₱150</td></tr>
+            <tr><th scope="row">Sweet Señorita <span class="item-detail">Spanish Latte</span></th><td>₱140</td><td>₱150</td></tr>
+            <tr><th scope="row">Caramel Macchiato</th><td>₱145</td><td>₱155</td></tr>
+            <tr><th scope="row">Choco-Loco <span class="item-detail">Mocha</span></th><td>₱150</td><td>₱160</td></tr>
+            <tr><th scope="row">Butter Me Up <span class="item-detail">Butterscotch</span></th><td>₱145</td><td>₱155</td></tr>
+            <tr><th scope="row">Nutty Business</th><td>₱145</td><td>₱155</td></tr>
+            <tr><th scope="row">Nutty Biscoff</th><td>₱155</td><td>₱165</td></tr>
+            <tr><th scope="row">The Daily Almond</th><td>₱145</td><td>₱155</td></tr>
+            <tr><th scope="row">French Kiss <span class="item-detail">French Vanilla</span></th><td>₱145</td><td>₱155</td></tr>
+            <tr><th scope="row">Salt Bae Latte <span class="item-detail">Salted Caramel</span></th><td>₱145</td><td>₱155</td></tr>
+            <tr><th scope="row">Matcha Problems <span class="item-detail">Dirty Matcha</span></th><td>₱140</td><td>₱150</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="non-coffee" aria-labelledby="non-coffee-title">
+        <table class="menu-table" aria-labelledby="non-coffee-title">
+          <thead>
+            <tr><td><h2 id="non-coffee-title">Non-coffee</h2></td><th scope="col">Hot</th><th scope="col">Cold</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Green Goddess <span class="item-detail">Matcha Latte</span></th><td>₱130</td><td>₱140</td></tr>
+            <tr><th scope="row">Spill the Tea <span class="item-detail">Black Tea</span></th><td>₱105</td><td>₱115</td></tr>
+            <tr><th scope="row">Fruit With Benefits <span class="item-detail">Passion Fruit Tea</span></th><td><span aria-hidden="true" class="no-price">—</span><span class="visually-hidden">No hot price listed</span></td><td>₱125</td></tr>
+            <tr><th scope="row">Mango No. 5 <span class="item-detail">Mango Black Tea</span></th><td><span aria-hidden="true" class="no-price">—</span><span class="visually-hidden">No hot price listed</span></td><td>₱125</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="appetizers" aria-labelledby="appetizers-title">
+        <table class="menu-table" aria-labelledby="appetizers-title">
+          <thead>
+            <tr><td><h2 id="appetizers-title">Appetizers</h2></td><th scope="col">Price</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Fries</th><td>TBA</td></tr>
+            <tr><th scope="row">Fried Enoki</th><td>TBA</td></tr>
+            <tr><th scope="row">Chicken Nuggets</th><td>TBA</td></tr>
+            <tr><th scope="row">Mini Pizza Roll</th><td>TBA</td></tr>
+            <tr><th scope="row">Nachos</th><td>TBA</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="sandwiches" aria-labelledby="sandwiches-title">
+        <table class="menu-table" aria-labelledby="sandwiches-title">
+          <thead>
+            <tr><td><h2 id="sandwiches-title">Sandwiches</h2></td><th scope="col">Price</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Clubhouse</th><td>TBA</td></tr>
+            <tr><th scope="row">Beef Burger</th><td>TBA</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="pasta" aria-labelledby="pasta-title">
+        <table class="menu-table" aria-labelledby="pasta-title">
+          <thead>
+            <tr><td><h2 id="pasta-title">Pasta</h2></td><th scope="col">Price</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Bolognese</th><td>TBA</td></tr>
+            <tr><th scope="row">Carbonara</th><td>TBA</td></tr>
+            <tr><th scope="row">Pesto</th><td>TBA</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="rice-meals" aria-labelledby="rice-meals-title">
+        <table class="menu-table" aria-labelledby="rice-meals-title">
+          <thead>
+            <tr><td><h2 id="rice-meals-title">Rice meals</h2></td><th scope="col">Price</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Pinoy Breakfast</th><td>TBA</td></tr>
+            <tr><th scope="row">Crispy Binagoongan</th><td>TBA</td></tr>
+            <tr><th scope="row">Crispy Kare-Kare</th><td>TBA</td></tr>
+            <tr><th scope="row">Buffalo Wings</th><td>TBA</td></tr>
+            <tr><th scope="row">Chicken Teriyaki</th><td>TBA</td></tr>
+            <tr><th scope="row">Sisig</th><td>TBA</td></tr>
+            <tr><th scope="row">Crispy Bagnet</th><td>TBA</td></tr>
+            <tr><th scope="row">Beef Tapa</th><td>TBA</td></tr>
+          </tbody>
+        </table>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="visit">
+    <div class="shell footer-inner">
+      <div>
+        <h2>Find us</h2>
+        <address>Purok Mulawin, Brgy. Lourdes,<br>Cabanatuan City</address>
+        <a class="directions" href="https://www.google.com/maps/search/?api=1&amp;query=R.Side+Cafe%2C+Purok+Mulawin%2C+Brgy.+Lourdes%2C+Cabanatuan+City">Get directions</a>
+      </div>
+      <span class="social-handle">@R.SIDECAFE</span>
+    </div>
+  </footer>
+</body>
+</html>
